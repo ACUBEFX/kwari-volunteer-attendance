@@ -9,6 +9,12 @@ export default function App() {
 
   async function register(e) {
     e.preventDefault();
+
+    if (!supabase) {
+  setMessage('Connection error. Please contact the administrator.');
+  return;
+    }
+    
     setLoading(true);
     setMessage('');
 
