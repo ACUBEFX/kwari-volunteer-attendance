@@ -1,3 +1,4 @@
+
 * {
   box-sizing: border-box;
 }
@@ -12,48 +13,72 @@ body {
 .page {
   min-height: 100vh;
   display: flex;
-  align-items: center;
   justify-content: center;
+  align-items: center;
   padding: 24px;
 }
 
-.form-card {
+.card {
   width: 100%;
   max-width: 460px;
   background: white;
   padding: 35px 28px;
   border-radius: 18px;
   box-shadow: 0 10px 35px rgba(0,0,0,0.08);
+  text-align: center;
+}
+
+.brand-mark {
+  width: 48px;
+  height: 48px;
+  margin: 0 auto 15px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: #174b39;
+  color: white;
+  font-size: 25px;
 }
 
 h1 {
-  text-align: center;
+  font-size: 23px;
   letter-spacing: 2px;
-  margin-bottom: 8px;
+  margin: 0;
   color: #174b39;
 }
 
 .tagline {
-  text-align: center;
-  font-size: 11px;
+  font-size: 10px;
   letter-spacing: 2px;
   color: #b38a35;
-  margin-bottom: 35px;
+  margin: 10px 0 25px;
+}
+
+.divider {
+  height: 1px;
+  background: #e6ece8;
+  margin-bottom: 25px;
 }
 
 h2 {
-  font-size: 25px;
-  margin-bottom: 10px;
+  font-size: 24px;
+  margin: 0 0 10px;
 }
 
-p {
-  line-height: 1.6;
+.description {
   color: #66736d;
+  font-size: 14px;
+  line-height: 1.6;
+  margin-bottom: 25px;
+}
+
+form {
+  text-align: left;
 }
 
 label {
   display: block;
-  margin: 22px 0 8px;
+  margin: 20px 0 8px;
   font-weight: bold;
   font-size: 14px;
 }
@@ -89,7 +114,24 @@ button:disabled {
 }
 
 .message {
+  padding: 13px;
   margin-top: 20px;
-  text-align: center;
-  font-weight: bold;
+  border-radius: 8px;
+  font-size: 14px;
+}
+
+.success {
+  background: #e6f5eb;
+  color: #17643a;
+}
+
+.error {
+  background: #fff0ed;
+  color: #a33225;
+}
+
+.footer {
+  margin-top: 28px;
+  font-size: 11px;
+  color: #929c96;
 }
